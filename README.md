@@ -1,7 +1,7 @@
 # I-Lin Wang — Personal Academic Website
 
 A static, responsive personal homepage rebuilt from the CV data in
-`nsc/C302_260210.docx` (content current to 2026). No build step, no
+`nsc/C302_261216.docx` (content current to December 2026). No build step, no
 dependencies — just plain HTML + one CSS file.
 
 ## Files
@@ -11,9 +11,9 @@ ilin_homepage/
 ├─ index.html            Home / About (bio, education, appointments, honors,
 │                        prospective-student info)
 ├─ research.html         Research interests + NSC/NSTC & industry grants
-├─ publications.html     Journal (28), conference (142), thesis/books
+├─ publications.html     Journal (30), conference (152), thesis/books
 ├─ awards.html           Personal honors + student thesis/project awards
-├─ students.html         Advising summary + 80 supervised master's theses
+├─ students.html         Advising summary + 84 supervised master's theses
 ├─ css/style.css         All styling (palette inherited from the original
 │                        site: grey page, #646464 bars, daffodil yellow)
 ├─ images/photo.jpg      Profile photo
