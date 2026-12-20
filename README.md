@@ -42,3 +42,4 @@ site (`username.github.io`) or a project subpath.
 Text lives directly in the `.html` files — edit and re-push. The list content
 was generated from the Word document; if you regenerate it later, the year tags
 are auto-derived from the first year in each entry.
+
