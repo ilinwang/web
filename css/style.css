@@ -20,7 +20,8 @@
 html{scroll-behavior:smooth}
 body{
   margin:0; padding:0; background:var(--pagebg); color:var(--ink);
-  font-family:Verdana,-apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",Arial,sans-serif;
+  /* Latin fonts first (none of them has Chinese glyphs), then Chinese: Iansui 芫荽, falling back to 標楷體 */
+  font-family:Verdana,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Iansui","芫荽","DFKai-SB","標楷體","BiauKai",sans-serif;
   font-size:15px; line-height:1.65; -webkit-font-smoothing:antialiased;
 }
 .page{max-width:var(--maxw); margin:0 auto; background:#fff;
@@ -55,7 +56,7 @@ a:hover{color:var(--linkhover); text-decoration:underline}
   padding:32px 0 24px; border-bottom:1px solid var(--line)}
 .hero-photo{width:170px; height:auto; border:1px solid #b5b5b5; padding:3px; background:#fff;
   box-shadow:0 3px 10px rgba(0,0,0,.18)}
-.hero h1{margin:.05em 0; font-family:Georgia,serif; font-size:1.9rem; line-height:1.15; color:#4a4a4a}
+.hero h1{margin:.05em 0; font-family:Georgia,"Iansui","芫荽","DFKai-SB","標楷體","BiauKai",serif; font-size:1.9rem; line-height:1.15; color:#4a4a4a}
 .hero .zh{font-size:1.3rem; color:var(--muted); font-weight:600; margin-left:.35em}
 .hero .role{margin:.15em 0 .7em; font-size:1.02rem}
 .hero .role .unit{color:var(--muted)}
@@ -71,14 +72,14 @@ a:hover{color:var(--linkhover); text-decoration:underline}
 .stats{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin:28px 0 4px}
 .stat{background:#fff; border:1px solid #c6c6c6; border-bottom:3px solid var(--yellow);
   padding:14px 12px; text-align:center}
-.stat .n{font-family:Georgia,serif; font-size:1.75rem; font-weight:700; color:var(--bar); line-height:1}
+.stat .n{font-family:Georgia,"Iansui","芫荽","DFKai-SB","標楷體","BiauKai",serif; font-size:1.75rem; font-weight:700; color:var(--bar); line-height:1}
 .stat .l{font-size:.78rem; color:var(--muted); margin-top:6px; letter-spacing:.02em}
 
 /* sections — headings echo the old dark-grey bars with yellow bold text */
 section{padding:24px 0}
 .sec-h{display:flex; align-items:center; gap:12px; margin:0 0 16px;
   background:var(--bar); color:var(--yellow);
-  font-family:Verdana,Arial,sans-serif; font-size:.98rem; font-weight:700;
+  font-family:Verdana,Arial,"Iansui","芫荽","DFKai-SB","標楷體","BiauKai",sans-serif; font-size:.98rem; font-weight:700;
   padding:7px 12px; border-radius:2px; letter-spacing:.02em}
 .sec-h .count{font-size:.75rem; font-weight:700; color:var(--bar-d);
   background:var(--yellow); padding:1px 9px; border-radius:10px}
@@ -95,7 +96,7 @@ h3.sub{font-size:1rem; color:#4a4a4a; margin:26px 0 10px; font-weight:700;
 .reflist>li,.grantlist>li{display:grid; grid-template-columns:62px 1fr; gap:14px;
   padding:10px 0; border-bottom:1px solid var(--line); align-items:start}
 .reflist>li:last-child,.grantlist>li:last-child{border-bottom:none}
-.yr{font-family:Georgia,serif; font-weight:700; font-size:.84rem; color:#6b5900;
+.yr{font-family:Georgia,"Iansui","芫荽","DFKai-SB","標楷體","BiauKai",serif; font-weight:700; font-size:.84rem; color:#6b5900;
   background:var(--yellow-soft); border:1px solid var(--yellow-edge); border-radius:3px;
   text-align:center; padding:2px 4px; white-space:nowrap}
 .reflist.studentlist>li{grid-template-columns:122px 1fr}
