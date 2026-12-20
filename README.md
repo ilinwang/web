@@ -14,12 +14,17 @@ ilin_homepage/
 ├─ publications.html     Journal (30), conference (152), thesis/books
 ├─ awards.html           Personal honors + student thesis/project awards
 ├─ students.html         Advising summary + 84 supervised master's theses
+├─ cv_zh.html            中文履歷 (Chinese resume; same content as the PDF,
+│                        set in the Iansui 芫荽 web font)
 ├─ css/style.css         All styling (palette inherited from the original
 │                        site: grey page, #646464 bars, daffodil yellow)
 ├─ images/photo.jpg      Profile photo
 ├─ images/banner.jpg     Daffodil banner from the original site header
-└─ files/student_bg1.pdf 新生背景調查表 (background survey for prospective
+├─ files/student_bg1.pdf 新生背景調查表 (background survey for prospective
                          graduate students)
+├─ files/I-Lin_Wang_CV.pdf          Full CV (PDF)
+├─ files/I-Lin_Wang_Short_CV.pdf    Two-page short CV (PDF)
+└─ files/I-Lin_Wang_CV_Chinese.pdf  Two-page Chinese resume (PDF)
 ```
 
 ## Publish to GitHub Pages
